@@ -9,4 +9,4 @@
  
 ### ✅ 배포
 - Netlify로 배포
-  - [https://karaokerandomizer.netlify.app](https://karaokerandomizer.netlify.app/)
+  - <a href="https://karaokerandomizer.netlify.app" target="_blank">https://karaokerandomizer.netlify.app</a>
